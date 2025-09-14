@@ -113,4 +113,3 @@ void translateIR() {
     delay(500);
 }
 */
->>>>>>> 3cade59 (initial commit)
